@@ -1,0 +1,7 @@
+name = "moajang-api"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# GitHub Pages 주소(경로 제외). 여러 개면 쉼표로 구분
+ALLOW_ORIGIN = "https://mmmmwon.github.io"
